@@ -1,7 +1,7 @@
 # Pinkie-Pie-Dress-Ups 🎈
 
 A non-commercial HTML5 fan game dedicated to Pinkie Pie from My Little Pony: Equestria Girls. Based on assets and inspiration from starsue.net and Hasbro.com.
-
+Play here:https://alexitostar.github.io/Pinkie-Pie-Dress-Ups/
 ---
 
 ## ⚖️ License & Disclaimer
